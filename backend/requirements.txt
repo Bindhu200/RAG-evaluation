@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+langchain-text-splitters
+pypdf
+python-docx
+pytest
+httpx
